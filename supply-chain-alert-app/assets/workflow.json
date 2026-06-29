@@ -1,0 +1,33 @@
+{
+  "name": "Supply Chain Disruption Alert System",
+  "nodes": [
+    {
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger"
+    },
+    {
+      "name": "Get Supplier Watchlist",
+      "type": "n8n-nodes-base.airtable"
+    },
+    {
+      "name": "Search Supplier News",
+      "type": "n8n-nodes-base.httpRequest"
+    },
+    {
+      "name": "Score Disruption Risk",
+      "type": "n8n-nodes-base.groq"
+    },
+    {
+      "name": "Parse Risk JSON",
+      "type": "n8n-nodes-base.code"
+    },
+    {
+      "name": "Create Airtable Risk Record",
+      "type": "n8n-nodes-base.airtable"
+    },
+    {
+      "name": "Send Slack Alert",
+      "type": "n8n-nodes-base.slack"
+    }
+  ]
+}

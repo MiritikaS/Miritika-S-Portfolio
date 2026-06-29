@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Miritika Sivasankaran | One-Page Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body { background: #fff; }
+      .print-bar {
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px;
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+        z-index: 10;
+      }
+      .onepage {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 42px;
+      }
+      .onepage-header {
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        gap: 24px;
+        padding-bottom: 22px;
+        border-bottom: 3px solid var(--ink);
+      }
+      .onepage h1 {
+        font-size: 46px;
+        line-height: 1;
+      }
+      .onepage h2 {
+        margin-top: 26px;
+        font-size: 24px;
+      }
+      .summary {
+        color: #3f4851;
+        font-size: 16px;
+        line-height: 1.58;
+      }
+      .mini-contact {
+        display: grid;
+        gap: 8px;
+        color: var(--muted);
+        font-weight: 700;
+        text-align: right;
+      }
+      .onepage-project {
+        margin-top: 14px;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .onepage-project h3 {
+        font-size: 21px;
+      }
+      .onepage-project p,
+      .onepage-project li {
+        color: #3f4851;
+        line-height: 1.48;
+      }
+      .skill-line {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 14px;
+      }
+      .skill-line span {
+        padding: 7px 9px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 800;
+      }
+      @media print {
+        .print-bar { display: none; }
+        .onepage { padding: 18px; }
+        .onepage-project { break-inside: avoid; }
+      }
+      @media (max-width: 760px) {
+        .onepage { padding: 24px 18px; }
+        .onepage-header { grid-template-columns: 1fr; }
+        .mini-contact { text-align: left; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="print-bar">
+      <button class="button primary" type="button" onclick="window.print()">Print or Save as PDF</button>
+      <a class="button secondary" href="index.html">Back to Website</a>
+    </div>
+    <main class="onepage">
+      <header class="onepage-header">
+        <div>
+          <p class="eyebrow">Data Analyst | Aspiring AI Software Engineer</p>
+          <h1>Miritika Sivasankaran</h1>
+          <p class="summary">
+            Data Analyst and aspiring AI Software Engineer with 1+ year of supply chain analytics
+            experience at Shahi Exports Pvt. Ltd. Certified in Business Analytics with Generative AI
+            from IIT Guwahati. Built ML pipelines on Databricks and Snowflake, Power BI dashboards,
+            Streamlit apps, and AI automation workflows.
+          </p>
+        </div>
+        <div class="mini-contact">
+          <span>miritikasivasankaran@gmail.com</span>
+          <span>+91 63832 82227</span>
+          <span>Erode, Tamil Nadu</span>
+          <span>linkedin.com/in/miritika-sivasankaran-12893b293</span>
+        </div>
+      </header>
+
+      <section>
+        <h2>Featured Projects</h2>
+        <article class="onepage-project">
+          <h3>Loan Risk Analysis System</h3>
+          <p>
+            Credit risk analytics system combining internal bank and CIBIL data for applicant risk
+            prediction, Power BI monitoring, and Streamlit approval recommendation.
+          </p>
+          <ul>
+            <li>51,336 customer records, 13,334 high-risk customers, Logistic Regression accuracy 93.19%, ROC-AUC 95.92%.</li>
+            <li>Built SQL cleaning, EDA, Power BI dashboards, Python model, and Streamlit decision-support app.</li>
+          </ul>
+        </article>
+        <article class="onepage-project">
+          <h3>BiteRush ETA and Delay Analysis</h3>
+          <p>
+            Food delivery analytics and ETA prediction system using Snowflake, Databricks, Random
+            Forest regression, Power BI dashboards, and Streamlit prediction UI.
+          </p>
+          <ul>
+            <li>45,593 orders, 29.84% delayed share, Random Forest MAE 3.17 minutes, R2 0.821.</li>
+            <li>Identified delay drivers including jam traffic, weather, festivals, low-rated partners, and multiple deliveries.</li>
+          </ul>
+        </article>
+        <article class="onepage-project">
+          <h3>Supply Chain Disruption Alert System</h3>
+          <p>
+            AI-powered early-warning workflow using n8n, Airtable, NewsAPI, Groq Llama 3, and Slack
+            to convert supplier news into risk scores and action alerts.
+          </p>
+          <ul>
+            <li>Hourly monitoring cycle, 7/10 Slack threshold, 24-72 hour early-warning concept, 625+ analyst hours saved/year.</li>
+            <li>Logs risk events in Airtable and alerts teams for logistics, labor, regulation, natural disaster, and geopolitical risks.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <div class="skill-line">
+          <span>SQL</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span>
+          <span>Snowflake</span><span>Databricks</span><span>Power BI</span><span>Streamlit</span>
+          <span>Plotly</span><span>n8n</span><span>Groq Llama 3</span><span>Airtable</span><span>Slack</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
